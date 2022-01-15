@@ -59,10 +59,16 @@ file.set("location", location);
 
 # Getting values
 ```java
-// Get String
 file.getString("path");
-// Get String or default value
-file.getString("path", "defaultValue"); // Default value if path is null
+file.getString("path", new String[][]{{"%playerName%", player.getName(), {"%xpLevel%", "20"}}}); // Get String with replacements
+file.getString("path", "defaultValue"); // Get String of default value if path is null
+file.getBoolean("path");
+file.getInt("path");
+file.getLong("path");
+file.getDouble("path");
+file.getList("path");
+file.getLocation("path");
+file.getItemStack("path");
 ```
 
 # Checking value exist
@@ -72,7 +78,16 @@ file.contains("path"); // Return boolean
 
 # Checking value type
 ```java
-file.isString("path") // Return boolean
+// Return boolean
+file.isString("path");
+file.isLocation("path");
+file.isList("path");
+file.isDouble("path");
+file.isString("path");
+file.isLong("path");
+file.isInt("path");
+file.isBoolean("path");
+file.isString("path");
 ```
 
 # Send messages to CommandSender from file
