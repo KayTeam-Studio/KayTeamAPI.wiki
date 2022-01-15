@@ -1,1 +1,3 @@
-Welcome to the KayTeamAPI wiki!
+# API usage
+## YAML Files
+https://github.com/KayTeam-Studio/KayTeamAPI/wiki/YAML-Files
