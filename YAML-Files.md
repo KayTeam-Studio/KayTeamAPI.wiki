@@ -59,35 +59,34 @@ file.set("location", location);
 
 # Getting values
 ```java
-file.getString("path");
-file.getString("path", new String[][]{{"%playerName%", player.getName(), {"%xpLevel%", "20"}}}); // Get String with replacements
-file.getString("path", "defaultValue"); // Get String of default value if path is null
-file.getBoolean("path");
-file.getInt("path");
-file.getLong("path");
-file.getDouble("path");
-file.getList("path");
-file.getLocation("path");
-file.getItemStack("path");
+String string = file.getString("path");
+String stringReplaced = file.getString("path", new String[][]{{"%playerName%", player.getName(), {"%xpLevel%", "20"}}}); // Get String with replacements
+String stringWithDefaultValue = file.getString("path", "defaultValue"); // Get String of default value if path is null
+boolean boolean = file.getBoolean("path");
+int int =file.getInt("path");
+long long = file.getLong("path");
+double double = file.getDouble("path");
+List<?> list = file.getList("path");
+Location location = file.getLocation("path");
+ItemStack itemStack = file.getItemStack("path");
 ```
 
 # Checking value exist
 ```java
-file.contains("path"); // Return boolean
+boolean containsPath = file.contains("path"); // Return boolean
 ```
 
 # Checking value type
 ```java
 // Return boolean
-file.isString("path");
-file.isLocation("path");
-file.isList("path");
-file.isDouble("path");
-file.isString("path");
-file.isLong("path");
-file.isInt("path");
-file.isBoolean("path");
-file.isString("path");
+boolean isString = file.isString("path");
+boolean isLocation = file.isLocation("path");
+boolean isList = file.isList("path");
+boolean isDouble = file.isDouble("path");
+boolean isString = file.isString("path");
+boolean isLong = file.isLong("path");
+boolean isInt = file.isInt("path");
+boolean isBoolean = file.isBoolean("path");
 ```
 
 # Send messages to CommandSender from file
