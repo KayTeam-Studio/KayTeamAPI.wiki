@@ -49,7 +49,7 @@ file.set("integer", 1);
 file.set("double", 1.0);
 file.set("boolean", true);
 
-// MATERIAL, AMOUNT, NAME, LORE, FLAGS, ENCHANTMENTS, DATA, DURABILITY, NBT, HEAD-OWNER
+// MATERIAL, AMOUNT, NAME, LORE, FLAGS, ENCHANTMENTS, DATA, DURABILITY, NBT, HEAD-OWNER, BASE64-TEXTURE
 // Material ID can be in any version, exampl: GRASS_BLOCK is the same to 2
 file.set("itemStack", itemStack);
 
